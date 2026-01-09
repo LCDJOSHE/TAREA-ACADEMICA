@@ -22,7 +22,8 @@
     "db:push:auth": "prisma db push --config prisma-auth.config.ts",
     "db:push:academic": "prisma db push --config prisma-academic.config.ts",
     "db:push:support": "prisma db push --config prisma-support.config.ts",
-    "db:push:all": "npm run db:push:auth && npm run db:push:academic && npm run db:push:support"
+    "db:push:all": "npm run db:push:auth && npm run db:push:academic && npm run db:push:support",
+    "seed": "node prisma/seed.js"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",
